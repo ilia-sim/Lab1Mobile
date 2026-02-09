@@ -38,6 +38,9 @@ import androidx.compose.ui.unit.sp
 import com.example.lab1mobile.R
 import com.example.lab1mobile.ui.theme.BusinessCardTheme
 
+const val TABLET_SPEC = "spec:width=1280dp,height=800dp,dpi=240"
+const val PHONE_SPEC = "spec:width=411dp,height=891dp"
+
 @Composable
 fun BusinessCard() {
     val configuration = LocalConfiguration.current
@@ -62,13 +65,13 @@ fun BusinessCard() {
 @Preview(
     showBackground = true,
     showSystemUi = true,
-    device = "spec:width=1280dp,height=800dp,dpi=240",
+    device = TABLET_SPEC,
     locale = "ru",
 )
 @Preview(
     showBackground = true,
     showSystemUi = true,
-    device = "spec:width=411dp,height=891dp",
+    device = PHONE_SPEC,
     uiMode = 33,
 )
 @Composable
