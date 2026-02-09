@@ -17,9 +17,3 @@ class MainActivity : ComponentActivity() {
         }
     }
 }
-
-@Preview(showBackground = true)
-@Composable
-fun BusinessCardPreview() {
-    BusinessCard()
-}
