@@ -128,13 +128,17 @@ fun LandscapeLayout(modifier: Modifier = Modifier) {
         Spacer(Modifier.width(0.dp))
         Row(
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.Center,
+            horizontalArrangement = Arrangement.Center
         ) {
             Avatar(Modifier
                 .clip(CircleShape)
                 .background(MaterialTheme.colorScheme.primaryContainer)
                 .size(dimensionResource(R.dimen.avatar_size)))
-            Spacer(Modifier.width(dimensionResource(R.dimen.spacing)))
+        }
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.Center,
+        ) {
             Name()
         }
         Contacts()
