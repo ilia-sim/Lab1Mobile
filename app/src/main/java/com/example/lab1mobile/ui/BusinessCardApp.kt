@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeContentPadding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.Email
@@ -104,7 +105,7 @@ fun PortraitLayout(modifier: Modifier = Modifier) {
             verticalArrangement = Arrangement.Center,
         ) {
             Avatar(Modifier
-                .clip(MaterialTheme.shapes.large)
+                .clip(CircleShape)
                 .background(MaterialTheme.colorScheme.primaryContainer)
                 .size(dimensionResource(R.dimen.avatar_size)))
             Spacer(Modifier.height(dimensionResource(R.dimen.spacing)))
@@ -127,7 +128,7 @@ fun LandscapeLayout(modifier: Modifier = Modifier) {
             horizontalArrangement = Arrangement.Center,
         ) {
             Avatar(Modifier
-                .clip(MaterialTheme.shapes.large)
+                .clip(CircleShape)
                 .background(MaterialTheme.colorScheme.primaryContainer)
                 .size(dimensionResource(R.dimen.avatar_size)))
             Spacer(Modifier.width(dimensionResource(R.dimen.spacing)))
