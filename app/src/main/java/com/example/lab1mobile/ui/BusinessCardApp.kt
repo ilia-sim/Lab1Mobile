@@ -25,6 +25,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.res.dimensionResource
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -155,7 +156,8 @@ fun Name(modifier: Modifier = Modifier) {
             text = stringResource(R.string.person_name),
             fontSize = dimensionResource(R.dimen.big_font_size).value.sp,
             fontWeight = FontWeight.Bold,
-            textAlign = TextAlign.Center
+            textAlign = TextAlign.Center,
+            color = colorResource(id = R.color.name_color)
         )
         Spacer(Modifier.width(dimensionResource(R.dimen.spacing)))
         Text(
@@ -180,6 +182,7 @@ fun Contacts(modifier: Modifier = Modifier) {
             text = stringResource(R.string.contacts),
             fontSize = fontSize,
             fontWeight = FontWeight.Bold,
+            color = colorResource(id = R.color.contact_color)
         )
         Spacer(Modifier.height(spacing))
         Contact(
